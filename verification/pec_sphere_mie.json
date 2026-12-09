@@ -1,0 +1,44 @@
+{
+  "description": "5 cm PEC sphere, 50 m, 24.15 GHz; monostatic RCS from RadarSim (CPU and GPU) vs exact Mie series for three meshes.",
+  "runs": [
+    {
+      "mesh_divisor": 2,
+      "radius_m": 0.05,
+      "range_m": 50,
+      "triangles": 5040,
+      "max_edge_m": 0.006162843704223633,
+      "lambda_m": 0.012413766376811594,
+      "Mie_m2": 0.0081027582655713,
+      "gpu_sigma_m2": 0.007897135959553367,
+      "cpu_sigma_m2": 0.007897330354813761,
+      "Mie_error_dB": -0.11163267507062372,
+      "parity_L2_dB": -93.61756303634957
+    },
+    {
+      "mesh_divisor": 4,
+      "radius_m": 0.05,
+      "range_m": 50,
+      "triangles": 20448,
+      "max_edge_m": 0.0030843579769134523,
+      "lambda_m": 0.012413766376811594,
+      "Mie_m2": 0.0081027582655713,
+      "gpu_sigma_m2": 0.0077970037598097085,
+      "cpu_sigma_m2": 0.007797120396965944,
+      "Mie_error_dB": -0.16705138890824123,
+      "parity_L2_dB": -94.10823596289455
+    },
+    {
+      "mesh_divisor": 8,
+      "radius_m": 0.05,
+      "range_m": 50,
+      "triangles": 82368,
+      "max_edge_m": 0.001542547196149826,
+      "lambda_m": 0.012413766376811594,
+      "Mie_m2": 0.0081027582655713,
+      "gpu_sigma_m2": 0.007777423097485494,
+      "cpu_sigma_m2": 0.007777538136872466,
+      "Mie_error_dB": -0.1779715699945612,
+      "parity_L2_dB": -91.07623685991798
+    }
+  ]
+}

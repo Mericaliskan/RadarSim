@@ -1,0 +1,37 @@
+{
+  "description": "5 cm homogeneous lossy dielectric sphere (relative permittivity 19 - j17), 50 m, 24.15 GHz; PO vs dielectric Mie series.",
+  "reference_checks": {
+    "pec_rcs_m2": 0.008102758265571304,
+    "rayleigh_ratio": 0.9999995983659684
+  },
+  "rows": [
+    {
+      "case": "H4_lossy",
+      "radius_m": 0.05,
+      "range_m": 50.0,
+      "carrier_hz": 24150000000.0,
+      "tx_power_w": 1.0,
+      "epsilon_real": 19.0,
+      "epsilon_imag": 17.0,
+      "mie_rcs_m2": 0.0036857993000969837,
+      "cpu_rcs_m2": 0.0037988059751737305,
+      "gpu_rcs_m2": 0.0037987460503639057,
+      "po_mie_error_db": 0.13108578308875607,
+      "gpu_cpu_l2_db": -95.54310728899716
+    },
+    {
+      "case": "H8_lossy",
+      "radius_m": 0.05,
+      "range_m": 50.0,
+      "carrier_hz": 24150000000.0,
+      "tx_power_w": 1.0,
+      "epsilon_real": 19.0,
+      "epsilon_imag": 17.0,
+      "mie_rcs_m2": 0.0036857993000969837,
+      "cpu_rcs_m2": 0.003812267092860913,
+      "gpu_rcs_m2": 0.003812212083389641,
+      "po_mie_error_db": 0.14645370348952066,
+      "gpu_cpu_l2_db": -92.32647030862574
+    }
+  ]
+}

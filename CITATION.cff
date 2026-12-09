@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the article below."
+title: "RadarSim: Applied Sciences reproducibility data"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - family-names: "Çalışkan"
+    given-names: "Merve Nur"
+    orcid: "https://orcid.org/0009-0000-4588-934X"
+    affiliation: "Mamtaş Bilişim A.Ş."
+  - family-names: "Büyükakkaşlar"
+    given-names: "M. Talha"
+    affiliation: "Mamtaş Bilişim A.Ş.; İstanbul Ticaret University"
+  - family-names: "Gürkaş-Aydın"
+    given-names: "Zeynep"
+    affiliation: "İstanbul University-Cerrahpaşa"
+preferred-citation:
+  type: article
+  title: "RadarSim: Physics-Based 24 GHz Human-Gait Micro-Doppler Simulation in Unreal Engine"
+  authors:
+    - family-names: "Çalışkan"
+      given-names: "Merve Nur"
+    - family-names: "Büyükakkaşlar"
+      given-names: "M. Talha"
+    - family-names: "Gürkaş-Aydın"
+      given-names: "Zeynep"
+  journal: "Applied Sciences"
+  year: 2026

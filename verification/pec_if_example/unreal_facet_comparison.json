@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "range_m": 5,
+      "side_m": 0.0001,
+      "GPU_CPU_dB": -119.63675063010731,
+      "GPU_fmcw_dB": -119.913421475371,
+      "CPU_fmcw_dB": -132.8907200682283,
+      "GPU_phase_difference_deg": -1.9301518653480123e-06,
+      "pass_gate": true
+    },
+    {
+      "range_m": 5,
+      "side_m": 1e-05,
+      "GPU_CPU_dB": -119.73976331372825,
+      "GPU_fmcw_dB": -119.73806964639769,
+      "CPU_fmcw_dB": -151.52962882074286,
+      "GPU_phase_difference_deg": -1.893504606101891e-06,
+      "pass_gate": true
+    },
+    {
+      "range_m": 5,
+      "side_m": 1e-06,
+      "GPU_CPU_dB": -119.86269093562109,
+      "GPU_fmcw_dB": -119.86040192811592,
+      "CPU_fmcw_dB": -153.06082445171037,
+      "GPU_phase_difference_deg": -1.8911615147725922e-06,
+      "pass_gate": true
+    },
+    {
+      "range_m": 6,
+      "side_m": 0.0001,
+      "GPU_CPU_dB": -117.5715896593116,
+      "GPU_fmcw_dB": -116.88812519070822,
+      "CPU_fmcw_dB": -134.47455186420643,
+      "GPU_phase_difference_deg": 5.085565583152485e-05,
+      "pass_gate": true
+    },
+    {
+      "range_m": 6,
+      "side_m": 1e-05,
+      "GPU_CPU_dB": -116.73206758509437,
+      "GPU_fmcw_dB": -116.72573615330299,
+      "CPU_fmcw_dB": -153.5765935569675,
+      "GPU_phase_difference_deg": 5.0875177921713505e-05,
+      "pass_gate": true
+    },
+    {
+      "range_m": 6,
+      "side_m": 1e-06,
+      "GPU_CPU_dB": -116.67902364560595,
+      "GPU_fmcw_dB": -116.67701994474487,
+      "CPU_fmcw_dB": -151.26831010505995,
+      "GPU_phase_difference_deg": 5.085669680664528e-05,
+      "pass_gate": true
+    }
+  ],
+  "scope": "Raw complex arrays vs real fmcw.py, no amplitude/phase fit. Tiny triangles bypass scene extraction/BuildPlan; full passes executed. TEval=0.00025 s; separate CPU TEval=0 covered by CPU CSV regression.",
+  "all_pass": true
+}

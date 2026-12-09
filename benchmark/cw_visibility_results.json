@@ -1,0 +1,66 @@
+{
+  "gain": 41676470942032.72,
+  "archive_iq_difference_percent": 0.0,
+  "rows": [
+    {
+      "case": "reference",
+      "depth_map_size": 1024,
+      "fov_deg": 70.0,
+      "self_occlusion": true,
+      "iq_percent": 0.0,
+      "f2": 138.48603647907674,
+      "f6": 18.3198818675224,
+      "f11": 0.6157457421004385
+    },
+    {
+      "case": "map512",
+      "depth_map_size": 512,
+      "fov_deg": 70.0,
+      "self_occlusion": true,
+      "iq_percent": 2.778674602508545,
+      "f2": 138.17023949629234,
+      "f6": 17.83828839983404,
+      "f11": 0.6206381483561575
+    },
+    {
+      "case": "map2048",
+      "depth_map_size": 2048,
+      "fov_deg": 70.0,
+      "self_occlusion": true,
+      "iq_percent": 3.0950098037719727,
+      "f2": 138.41733927203245,
+      "f6": 18.26946963957463,
+      "f11": 0.6316325918028214
+    },
+    {
+      "case": "fov50",
+      "depth_map_size": 1024,
+      "fov_deg": 50.0,
+      "self_occlusion": true,
+      "iq_percent": 14.15713119506836,
+      "f2": 138.42176491273764,
+      "f6": 18.245409101358337,
+      "f11": 0.6241481888917503
+    },
+    {
+      "case": "fov90",
+      "depth_map_size": 1024,
+      "fov_deg": 90.0,
+      "self_occlusion": true,
+      "iq_percent": 10.891060829162598,
+      "f2": 138.37103966743976,
+      "f6": 18.378717521431184,
+      "f11": 0.6101334178418852
+    },
+    {
+      "case": "visibility_off",
+      "depth_map_size": 1024,
+      "fov_deg": 70.0,
+      "self_occlusion": false,
+      "iq_percent": 20.683340072631836,
+      "f2": 138.21552807582378,
+      "f6": 18.018100981612573,
+      "f11": 0.638685378731139
+    }
+  ]
+}

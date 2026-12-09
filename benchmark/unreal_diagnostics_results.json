@@ -1,0 +1,648 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cpu": "Intel Core Ultra 7 255HX",
+  "chirps": 512,
+  "samples_per_chirp": 1000,
+  "bias_m": 0.004999999888241291,
+  "wall_clock_scope": "Async dispatch through completion callback, including CPU work, GPU, readback and file output.",
+  "reference": "512-bin, 1024 depth map, 70 deg, visibility enabled",
+  "cases": {
+    "warmup": {
+      "median_wall_s": 0.297563900006935,
+      "min_wall_s": 0.297563900006935,
+      "max_wall_s": 0.297563900006935,
+      "complex_l2": 0.0,
+      "error_db": null,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "warmup",
+          "rep": 0,
+          "bins": 512,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "warmup_0.npy",
+          "wall_s": 0.297563900006935,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0
+        }
+      ]
+    },
+    "reference": {
+      "median_wall_s": 0.3057670000125654,
+      "min_wall_s": 0.29684950000955723,
+      "max_wall_s": 0.5011303000210319,
+      "complex_l2": 0.0,
+      "error_db": null,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "reference",
+          "rep": 1,
+          "bins": 512,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "reference_1.npy",
+          "wall_s": 0.29684950000955723,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0
+        },
+        {
+          "case": "reference",
+          "rep": 2,
+          "bins": 512,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "reference_2.npy",
+          "wall_s": 0.5011303000210319,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0
+        },
+        {
+          "case": "reference",
+          "rep": 3,
+          "bins": 512,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "reference_3.npy",
+          "wall_s": 0.3057670000125654,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0
+        }
+      ]
+    },
+    "bins32": {
+      "median_wall_s": 0.14668569999048486,
+      "min_wall_s": 0.14389080001274124,
+      "max_wall_s": 0.2107238999742549,
+      "complex_l2": 0.0014647273186949572,
+      "error_db": -56.68486436638349,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "bins32",
+          "rep": 1,
+          "bins": 32,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins32_1.npy",
+          "wall_s": 0.14389080001274124,
+          "actual": {
+            "bins": 32,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0014647273186949572
+        },
+        {
+          "case": "bins32",
+          "rep": 2,
+          "bins": 32,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins32_2.npy",
+          "wall_s": 0.2107238999742549,
+          "actual": {
+            "bins": 32,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0014647273186949572
+        },
+        {
+          "case": "bins32",
+          "rep": 3,
+          "bins": 32,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins32_3.npy",
+          "wall_s": 0.14668569999048486,
+          "actual": {
+            "bins": 32,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0014647273186949572
+        }
+      ]
+    },
+    "bins64": {
+      "median_wall_s": 0.16622740001184866,
+      "min_wall_s": 0.1649481999920681,
+      "max_wall_s": 0.34745409997412935,
+      "complex_l2": 0.00031981918127929767,
+      "error_db": -69.90190985657725,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "bins64",
+          "rep": 1,
+          "bins": 64,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins64_1.npy",
+          "wall_s": 0.16622740001184866,
+          "actual": {
+            "bins": 64,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.00031981918127929767
+        },
+        {
+          "case": "bins64",
+          "rep": 2,
+          "bins": 64,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins64_2.npy",
+          "wall_s": 0.34745409997412935,
+          "actual": {
+            "bins": 64,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.00031981918127929767
+        },
+        {
+          "case": "bins64",
+          "rep": 3,
+          "bins": 64,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins64_3.npy",
+          "wall_s": 0.1649481999920681,
+          "actual": {
+            "bins": 64,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.00031981918127929767
+        }
+      ]
+    },
+    "bins128": {
+      "median_wall_s": 0.18003309998312034,
+      "min_wall_s": 0.17923539999173954,
+      "max_wall_s": 0.271704500017222,
+      "complex_l2": 0.0003174799211078289,
+      "error_db": -69.96567472572787,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "bins128",
+          "rep": 1,
+          "bins": 128,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins128_1.npy",
+          "wall_s": 0.18003309998312034,
+          "actual": {
+            "bins": 128,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0003174799211078289
+        },
+        {
+          "case": "bins128",
+          "rep": 2,
+          "bins": 128,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins128_2.npy",
+          "wall_s": 0.271704500017222,
+          "actual": {
+            "bins": 128,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0003174799211078289
+        },
+        {
+          "case": "bins128",
+          "rep": 3,
+          "bins": 128,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins128_3.npy",
+          "wall_s": 0.17923539999173954,
+          "actual": {
+            "bins": 128,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0003174799211078289
+        }
+      ]
+    },
+    "bins256": {
+      "median_wall_s": 0.21148080000421032,
+      "min_wall_s": 0.2113736000028439,
+      "max_wall_s": 0.409324900014326,
+      "complex_l2": 6.542913917096434e-05,
+      "error_db": -83.6845758705907,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "bins256",
+          "rep": 1,
+          "bins": 256,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins256_1.npy",
+          "wall_s": 0.21148080000421032,
+          "actual": {
+            "bins": 256,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 6.542913917096434e-05
+        },
+        {
+          "case": "bins256",
+          "rep": 2,
+          "bins": 256,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins256_2.npy",
+          "wall_s": 0.409324900014326,
+          "actual": {
+            "bins": 256,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 6.542913917096434e-05
+        },
+        {
+          "case": "bins256",
+          "rep": 3,
+          "bins": 256,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "bins256_3.npy",
+          "wall_s": 0.2113736000028439,
+          "actual": {
+            "bins": 256,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 6.542913917096434e-05
+        }
+      ]
+    },
+    "map512": {
+      "median_wall_s": 0.28512480002245866,
+      "min_wall_s": 0.2840053999971133,
+      "max_wall_s": 0.2872180999838747,
+      "complex_l2": 0.12129599357242418,
+      "error_db": -18.323070874362482,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "map512",
+          "rep": 1,
+          "bins": 512,
+          "size": 512,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "map512_1.npy",
+          "wall_s": 0.2872180999838747,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.12129599357242418
+        },
+        {
+          "case": "map512",
+          "rep": 2,
+          "bins": 512,
+          "size": 512,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "map512_2.npy",
+          "wall_s": 0.2840053999971133,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.12129599357242418
+        },
+        {
+          "case": "map512",
+          "rep": 3,
+          "bins": 512,
+          "size": 512,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "map512_3.npy",
+          "wall_s": 0.28512480002245866,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.12129599357242418
+        }
+      ]
+    },
+    "map2048": {
+      "median_wall_s": 0.30189469998003915,
+      "min_wall_s": 0.2994542999949772,
+      "max_wall_s": 0.5161564000009093,
+      "complex_l2": 0.07029058917646679,
+      "error_db": -23.06205632814295,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "map2048",
+          "rep": 1,
+          "bins": 512,
+          "size": 2048,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "map2048_1.npy",
+          "wall_s": 0.5161564000009093,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.07029058917646679
+        },
+        {
+          "case": "map2048",
+          "rep": 2,
+          "bins": 512,
+          "size": 2048,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "map2048_2.npy",
+          "wall_s": 0.2994542999949772,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.07029058917646679
+        },
+        {
+          "case": "map2048",
+          "rep": 3,
+          "bins": 512,
+          "size": 2048,
+          "fov": 70.0,
+          "visibility": true,
+          "file": "map2048_3.npy",
+          "wall_s": 0.30189469998003915,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.07029058917646679
+        }
+      ]
+    },
+    "fov50": {
+      "median_wall_s": 0.2909648999921046,
+      "min_wall_s": 0.28649810000206344,
+      "max_wall_s": 0.6787463999935426,
+      "complex_l2": 0.0667825871000561,
+      "error_db": -23.506735215212093,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "fov50",
+          "rep": 1,
+          "bins": 512,
+          "size": 1024,
+          "fov": 50.0,
+          "visibility": true,
+          "file": "fov50_1.npy",
+          "wall_s": 0.6787463999935426,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0667825871000561
+        },
+        {
+          "case": "fov50",
+          "rep": 2,
+          "bins": 512,
+          "size": 1024,
+          "fov": 50.0,
+          "visibility": true,
+          "file": "fov50_2.npy",
+          "wall_s": 0.28649810000206344,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0667825871000561
+        },
+        {
+          "case": "fov50",
+          "rep": 3,
+          "bins": 512,
+          "size": 1024,
+          "fov": 50.0,
+          "visibility": true,
+          "file": "fov50_3.npy",
+          "wall_s": 0.2909648999921046,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.0667825871000561
+        }
+      ]
+    },
+    "fov90": {
+      "median_wall_s": 0.30128879999392666,
+      "min_wall_s": 0.2923984000226483,
+      "max_wall_s": 0.8618869999772869,
+      "complex_l2": 0.08956314412255886,
+      "error_db": -20.95741337753904,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "fov90",
+          "rep": 1,
+          "bins": 512,
+          "size": 1024,
+          "fov": 90.0,
+          "visibility": true,
+          "file": "fov90_1.npy",
+          "wall_s": 0.8618869999772869,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.08956314412255886
+        },
+        {
+          "case": "fov90",
+          "rep": 2,
+          "bins": 512,
+          "size": 1024,
+          "fov": 90.0,
+          "visibility": true,
+          "file": "fov90_2.npy",
+          "wall_s": 0.30128879999392666,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.08956314412255886
+        },
+        {
+          "case": "fov90",
+          "rep": 3,
+          "bins": 512,
+          "size": 1024,
+          "fov": 90.0,
+          "visibility": true,
+          "file": "fov90_3.npy",
+          "wall_s": 0.2923984000226483,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.08956314412255886
+        }
+      ]
+    },
+    "visibility_off": {
+      "median_wall_s": 0.3047952000051737,
+      "min_wall_s": 0.27855230000568554,
+      "max_wall_s": 0.8255711999954656,
+      "complex_l2": 0.34546446766246375,
+      "error_db": -9.231932296718266,
+      "deterministic": true,
+      "samples": [
+        {
+          "case": "visibility_off",
+          "rep": 1,
+          "bins": 512,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": false,
+          "file": "visibility_off_1.npy",
+          "wall_s": 0.8255711999954656,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.34546446766246375
+        },
+        {
+          "case": "visibility_off",
+          "rep": 2,
+          "bins": 512,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": false,
+          "file": "visibility_off_2.npy",
+          "wall_s": 0.3047952000051737,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.34546446766246375
+        },
+        {
+          "case": "visibility_off",
+          "rep": 3,
+          "bins": 512,
+          "size": 1024,
+          "fov": 70.0,
+          "visibility": false,
+          "file": "visibility_off_3.npy",
+          "wall_s": 0.27855230000568554,
+          "actual": {
+            "bins": 512,
+            "chirps": 512,
+            "samples": 1000,
+            "segments": 1
+          },
+          "complex_l2": 0.34546446766246375
+        }
+      ]
+    }
+  }
+}

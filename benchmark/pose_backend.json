@@ -1,0 +1,34 @@
+{
+  "description": "Matched four-clip MediaPipe vs GVHMR comparison (exploratory). Same Manny mesh, scale, 30 Hz animation, 5 m start, 0.85 m/s approach and receiver settings for both backends; AUC from dt32.domain_auc on the 77 measured s02 test rows.",
+  "clips": {
+    "clip_1": {
+      "synthetic_windows": 9,
+      "mediapipe_auc": 0.8571428571428571,
+      "gvhmr_auc": 0.784992784992785,
+      "slow_walk": false
+    },
+    "clip_2": {
+      "synthetic_windows": 5,
+      "mediapipe_auc": 0.8961038961038961,
+      "gvhmr_auc": 0.8,
+      "slow_walk": false
+    },
+    "clip_3": {
+      "synthetic_windows": 9,
+      "mediapipe_auc": 0.7893217893217893,
+      "gvhmr_auc": 0.9422799422799423,
+      "slow_walk": true
+    },
+    "clip_4": {
+      "synthetic_windows": 6,
+      "mediapipe_auc": 0.7662337662337663,
+      "gvhmr_auc": 0.7857142857142857,
+      "slow_walk": false
+    }
+  },
+  "pooled": {
+    "synthetic_windows": 29,
+    "mediapipe_auc": 0.9131213613972234,
+    "gvhmr_auc": 0.9202866099417824
+  }
+}
